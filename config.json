@@ -1,7 +1,7 @@
 {
-  "baseUrl": "http://172.241.7.161:25578",
-  "wsUrl": "ws://172.241.7.161:25578",
-  "apiUrl": "http://172.241.7.161/api",
+  "baseUrl": "http://sg-sgp05.altare.global:28662",
+  "wsUrl": "ws://sg-sgp05.altare.global:28662",
+  "apiUrl": "http://sg-sgp05.altare.global:28662/api",
   "version": "1.0.1",
   "maintenance": false,
   "maintenanceMessage": "System sedang maintenance. Coba lagi nanti.",
