@@ -1,7 +1,7 @@
 {
   "baseUrl": "http://205.166.98.121:5221",
   "wsUrl": "ws://205.166.98.121:5221",
-  "apiUrl": "http://205.166.98.121/api",
+  "apiUrl": "http://205.166.98.121:5221/api",
   "version": "1.0.1",
   "maintenance": false,
   "maintenanceMessage": "System sedang maintenance. Coba lagi nanti.",
